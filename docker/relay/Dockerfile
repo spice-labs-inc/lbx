@@ -6,7 +6,7 @@
 # 127.0.0.1 guestfwd target).
 # Base pinned by version and digest so a release rebuilds the same way;
 # Dependabot (.github/dependabot.yml) proposes version and digest updates.
-FROM python:3.15.0-alpine3.24@sha256:2699b90f4d562a22e2dd076c82f964032f64814204bff36d271a54ba4cc2c7e2
+FROM python:3.15.3-alpine3.24@sha256:8dd93c7c85ffa0a934cdbc771f47a0ed90866abb0a0a06ecc3a158764db1d9f1
 COPY relay.py /relay.py
 RUN adduser -D -H -u 65532 relay
 USER relay
